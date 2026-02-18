@@ -1,0 +1,36 @@
+{
+  "unified_api_key": "your-unified-proxy-api-key-here",
+  "port": 8001,
+  "host": "0.0.0.0",
+  "gemini": {
+    "enabled": true,
+    "API_KEY": "your-gemini-api-key-here",
+    "SNLM0E": "your-snlm0e-here",
+    "SECURE_1PSID": "your-secure-1psid-here",
+    "SECURE_1PSIDTS": "your-secure-1psidts-here",
+    "SECURE_1PSIDCC": "your-secure-1psidcc-here",
+    "SAPISID": "your-sapisid-here",
+    "SID": "your-sid-here",
+    "HSID": "your-hsid-here",
+    "SSID": "your-ssid-here",
+    "APISID": "your-apisid-here",
+    "PUSH_ID": "your-push-id-here",
+    "FULL_COOKIE": "your-full-cookie-string-here",
+    "MODEL_IDS": {
+      "flash": "56fdd199312815e2",
+      "pro": "e6fa609c3fa255c0",
+      "thinking": "e051ce1aa80aa576"
+    },
+    "PROXY_URL": "http://127.0.0.1:7897",
+    "PROXY_TRUST_ENV": true,
+    "DEBUG": true
+  },
+  "kimi": {
+    "enabled": true,
+    "ACTUAL_KIMI_URL": "https://www.kimi.com/apiv2/kimi.gateway.chat.v1.ChatService/Chat",
+    "AUTHORIZATION": "Bearer your-kimi-authorization-token-here",
+    "COOKIE_STR": "your-kimi-cookie-string-here",
+    "USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "DEVICE_ID": "your-kimi-device-id-here"
+  }
+}
